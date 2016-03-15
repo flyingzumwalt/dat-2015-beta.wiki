@@ -121,4 +121,4 @@ If you update Alice's age to `36` and run `datbeta import` again, dat will updat
 
 *Note: If no key is found in the provided data, dat will generate it automatically. That automatic key can be found in the metadata by using `datbeta export -d people --full`. For some use cases, importing data without a key is perfectly fine behavior, but in other cases, you will want to make sure your incoming data has one. It all depends on the nature of the data that you are importing.*
 
-Next: [[Collaboration | 03 collaboration]] 
+**Next Step:**  [[Collaboration | 03 collaboration]] 
