@@ -101,7 +101,7 @@ We imported the same data into our dat again, and because our data lacks a **uni
 
 ## Importing JSON with keys
 
-Let's wipe the slate and start over again. Run `dat destroy` to get rid of the data we imported above, and then run `dat init` to initialize a fresh dat store, again accepting the defaults for the three prompts.
+Let's wipe the slate and start over again. Run `dat destroy` to get rid of the data we imported above, and then run `datbeta init` to initialize a fresh dat store, again accepting the defaults for the three prompts.
 
 Now import the data again, but this time let's specify that the `name` field should be used as the key (we know this isn't probably a unique key, but let's entertain it for now).
 
@@ -117,6 +117,6 @@ $ datbeta import people.json --key=name -d people
 
 Because we're using a unique key, running `datbeta export -d people` shows no duplicates.
 
-If you update Alice's age to `36` and run `dat import` again, dat will update 1 row—Alice's.
+If you update Alice's age to `36` and run `datbeta import` again, dat will update 1 row—Alice's.
 
-*Note: If no key is found in the provided data, dat will generate it automatically. That automatic key can be found in the metadata by using `dat export -d people --full`. For some use cases, importing data without a key is perfectly fine behavior, but in other cases, you will want to make sure your incoming data has one. It all depends on the nature of the data that you are importing.*
+*Note: If no key is found in the provided data, dat will generate it automatically. That automatic key can be found in the metadata by using `datbeta export -d people --full`. For some use cases, importing data without a key is perfectly fine behavior, but in other cases, you will want to make sure your incoming data has one. It all depends on the nature of the data that you are importing.*
