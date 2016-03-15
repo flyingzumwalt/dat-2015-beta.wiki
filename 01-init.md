@@ -13,4 +13,4 @@ Run `datbeta init`. This will establish the current directory as a dat repositor
 
 You now have a dat repository! dat's internal data store is in a new directory, named `data.dat`.
 
-Next: [[Tabular Datasets | 02 tabular datasets]]
+**Next Step:**  [[Tabular Datasets | 02 tabular datasets]]
