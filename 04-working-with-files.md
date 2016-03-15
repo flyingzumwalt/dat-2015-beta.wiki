@@ -27,3 +27,5 @@ $ datbeta read wildcat.jpg > wildcat-is-out-of-dat.jpg
 You can double-click on `wildcat-is-out-of-dat.jpg` to open it up and view it, if you like.
 
 For the sake of speed and efficiency, datbeta doesn't store blobs inside the datasets. Instead they're kept in a "blob store"—a special directory—with each having an indexed "blob key."
+
+**Next Step**: [[Cloning Repositories | 05 datbeta clone]]
