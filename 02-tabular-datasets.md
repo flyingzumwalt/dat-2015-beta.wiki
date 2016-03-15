@@ -55,7 +55,7 @@ Copy the following newline-delimited JSON data, paste it into `people.json`, and
 Import the data into dat, under a dataset called “people”.
 
 ```
-dat import people.json -d people
+datbeta import people.json -d people
 ```
 
 The data about Bob and Alice is now stored within dat! But don't delete that JSON file quite yet.
@@ -66,7 +66,7 @@ The data about Bob and Alice is now stored within dat! But don't delete that JSO
 Get the data back out of dat by running:
 
 ```
-dat export -d people
+datbeta export -d people
 ```
 
 The output will look the same as what you put into dat.
@@ -76,7 +76,7 @@ The output will look the same as what you put into dat.
 So, let's say Bob had a birthday. Happy birthday, Bob! Go into Bob's row and update his age to 35. After you do that and save your changes, run:
 
 ```
-$ dat import people.json -d people
+$ datbeta import people.json -d people
 Wrote [+2, -0].
 Done importing data.
 Version: c29d843864f8271d6f1238e150074043bef01bdfa9ab3fad3c939806a87ad2d1
@@ -85,7 +85,7 @@ Version: c29d843864f8271d6f1238e150074043bef01bdfa9ab3fad3c939806a87ad2d1
 We imported the updated data into dat. So, we should see Bob is now 35, right?
 
 ```
-$ dat export -d people
+$ datbeta export -d people
 ```
 
 Oh, no! We've duplicated our data:
@@ -106,16 +106,16 @@ Let's wipe the slate and start over again. Run `dat destroy` to get rid of the d
 Now import the data again, but this time let's specify that the `name` field should be used as the key (we know this isn't probably a unique key, but let's entertain it for now).
 
 ```
-$ dat import people.json -d people -k name
+$ datbeta import people.json -d people -k name
 ```
 
 Now, if we run the import a second time with a key, dat will attempt to update the rows.
 
 ```
-$ dat import people.json --key=name -d people
+$ datbeta import people.json --key=name -d people
 ```
 
-Because we're using a unique key, running `dat export -d people` shows no duplicates.
+Because we're using a unique key, running `datbeta export -d people` shows no duplicates.
 
 If you update Alice's age to `36` and run `dat import` again, dat will update 1 row—Alice's.
 
