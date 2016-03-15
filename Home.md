@@ -1,4 +1,4 @@
-These are the steps from the original dat beta tutorial.  To run the steps, first install datbeta
+These are the steps from the original dat beta tutorial.  To run the steps, first [[install the 2015 dat beta | 00 Install datbeta]]
 
 1. [[Install the 2015 dat beta | 00 Install datbeta]]
 1. [[datbeta init | 01 init]]  
