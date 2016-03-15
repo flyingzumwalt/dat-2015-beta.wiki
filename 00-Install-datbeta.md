@@ -12,4 +12,4 @@ cd dat-2015-beta
 npm link
 ```
 
-**Next Step:** [[datbeta init | 01 init]]
+**Next Step:** [[init the repository | 01 init]]
