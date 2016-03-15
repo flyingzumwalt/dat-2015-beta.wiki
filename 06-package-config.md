@@ -39,4 +39,4 @@ To do this, we will open `package.json` to edit the default datbeta remote like 
 That's it! From now on, you can simply type `datbeta pull` to get the latest changes from `http://eukaryota.dathub.org/`, or `datbeta push` to update eukaryota with your latest changes.
 
 
-**Next Step**: [[Extra Credit | 07 extra credit]]
+**Bonus Next Step**: [[Extra Credit | 07 extra credit]]
