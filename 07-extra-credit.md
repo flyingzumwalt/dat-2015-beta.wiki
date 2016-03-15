@@ -12,10 +12,10 @@ Here's the pipeline, split up into 4 parts:
 {
   "import-data": [
     "bionode-ncbi search genome eukaryota",
-    "dat import -d eukaryota --key=uid"
+    "datbeta import -d eukaryota --key=uid"
   ],
   "search-ncbi": [
-    "dat export -d eukaryota",
+    "datbeta export -d eukaryota",
     "grep Guillardia",
     "tool-stream extractProperty assemblyid",
     "bionode-ncbi download assembly -",
@@ -56,9 +56,9 @@ convert-to-bam
 
 You can run a named pipeline by running `gasket run NAME`, where `NAME` is the name of your pipeline.
 
-We can skip the `import-data` pipeline since we have already cloned the `eukaryota` data into a local dat database.
+We can skip the `import-data` pipeline since we have already cloned the `eukaryota` data into a local datbeta database.
 
-The second pipeline, `search-ncbi`, starts by doing `dat export` and then takes the data from dat and uses it to download additional datasets from NCBI (National Center for Biotechnology Information), a server where lots of bioinformatics datasets are hosted.
+The second pipeline, `search-ncbi`, starts by doing `datbeta export` and then takes the data from datbeta and uses it to download additional datasets from NCBI (National Center for Biotechnology Information), a server where lots of bioinformatics datasets are hosted.
 
 Run this pipeline:
 
@@ -95,3 +95,5 @@ DEBUG=* gasket run convert-to-bam
 ```
 
 Congratulations, you just ran a DNA sequence alignment!
+
+**More Bonus**: [[Flatsheet | 08 flatsheet]]  
