@@ -11,3 +11,5 @@ git clone https://github.com/flyingzumwalt/dat-2015-beta.git
 cd dat-2015-beta
 npm link
 ```
+
+**Next Step:** [[datbeta init | 01 init]]
