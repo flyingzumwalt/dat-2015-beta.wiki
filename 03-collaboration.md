@@ -83,4 +83,4 @@ After checking out a dataset to a previous point in the past, you can still add 
 
 Although forks could be represented as conflicts to be merged immediately (as one might expect in a version control system such as Git), dat's philosophy is the opposite. We think that data tools should embrace forks as key support for experimentation during the scientific process. When a user pulls from a peer, forks will also be pulled so that each user has a complete picture of the graph.
 
-Next Step: [[Working with Files | 04 working with files]]
+**Next Step:**  [[Working with Files | 04 working with files]]
