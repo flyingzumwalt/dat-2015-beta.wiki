@@ -5,8 +5,8 @@
 On the terminal, create a new directory and navigate into it.
 
 ```
-mkdir datbetatutorial
-cd datbetatutorial
+mkdir dat-beta-tutorial
+cd dat-beta-tutorial
 ```
 
 Run `datbeta init`. This will establish the current directory as a dat repository. You'll be prompted for a name, description, and publisher for your new data—just hit "enter" to accept the suggested defaults.
