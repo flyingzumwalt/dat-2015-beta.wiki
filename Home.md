@@ -1,6 +1,6 @@
 These are the steps from the original dat beta tutorial.  To run the steps, first install datbeta
 
-1. [[Install the 2015 dat beta | Install datbeta]]
+1. [[Install the 2015 dat beta | 00 Install datbeta]]
 1. [[datbeta init | 01 init]]  
 1. [[Tabular Datasets | 02 tabular datasets]]  
 1. [[Collaboration | 03 collaboration]]  
