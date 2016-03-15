@@ -1,11 +1,11 @@
-Welcome to the dat-2015-beta wiki!
+These are the steps from the original dat beta tutorial.  To run the steps, first install datbeta
 
-
-[[01 init]]  
-[[02 tabular datasets]]  
-[[03 collaboration]]  
-[[04 working with files]]  
-[[05 dat clone]]  
-[[06 package config]]  
-[[07 extra credit]]  
-[[08 flatsheet]]  
+1. [[Install the 2015 dat beta | Install datbeta]]
+1. [[init | 01 init]]  
+1. [[Tabular Datasets | 02 tabular datasets]]  
+1. [[Collaboration | 03 collaboration]]  
+1. [[Working with Files | 04 working with files]]  
+1. [[dat clone | 05 dat clone]]  
+1. [[Package Config | 06 package config]]  
+1. [[Extra Credit | 07 extra credit]]  
+1. [[Flatsheet | 08 flatsheet]]  
