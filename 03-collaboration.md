@@ -1,6 +1,6 @@
 # Collaboration: change logs, messages, and repository status
 
-dat isn't just about working by yourself—it's a collaborative platform. So let's try collaborating with dat.
+datbeta isn't just about working by yourself—it's a collaborative platform. So let's try collaborating with dat.
 
 First, let's make a cities.csv dataset with the following contents:
 
@@ -11,10 +11,10 @@ cityId, name, region, country
 35682579, Copenhagen, Hovedstaden, Denmark
 ```
 
-Now, let's import it into a new "cities" dat repository, but this time we can add a "commit message." It's nice to add a message when you import data, so that other people (including your future self) can easily see what was changed with eac commit.
+Now, let's import it into a new "cities" datbeta repository, but this time we can add a "commit message." It's nice to add a message when you import data, so that other people (including your future self) can easily see what was changed with eac commit.
 
 ```
-dat import cities.csv -d cities -k cityId  -m "Added cities dataset"
+datbeta import cities.csv -d cities -k cityId  -m "Added cities dataset"
 ```
 
 ## Status
@@ -22,10 +22,10 @@ dat import cities.csv -d cities -k cityId  -m "Added cities dataset"
 Now we have 3 rows, and a new dataset called 'cities'. How can we check this? First, let's run:
 
 ```
-dat status
+datbeta status
 ```
 
-We can see what the current version is, how many datasets there are, how big the dat is, and when it was last updated.
+We can see what the current version is, how many datasets there are, how big the datbeta is, and when it was last updated.
 
 ## Updating data
 
@@ -38,7 +38,7 @@ Now, open the cities.csv file and add another row to the CSV data:
 Then, import the new data with a message:
 
 ```
-dat import cities.csv -d cities -k cityId  -m "Added Paris"
+datbeta import cities.csv -d cities -k cityId  -m "Added Paris"
 ```
 
 After you import, you will see that 1 row was added, like `Wrote [+1, -0].`. If 4 rows were added (`+4`), that means you forgot to add the `--key=cityId`. It's important to specify your key!
@@ -48,33 +48,33 @@ After you import, you will see that 1 row was added, like `Wrote [+1, -0].`. If 
 To see what changed in your dat, type:
 
 ```
-dat log
+datbeta log
 ```
 
 You'll see a history of changes, including the version, the date changed, and any metadata stored in the message.
 
 ## Go to another version
 
-You can always change the dat repository (the entire repository, not just a dataset) to another version. Data is never deleted from dat. Instead, different views of the data are provided, depending on the version that you're looking at. Let's try interacting with an older version of the data.
+You can always change the datbeta repository (the entire repository, not just a dataset) to another version. Data is never deleted from dat. Instead, different views of the data are provided, depending on the version that you're looking at. Let's try interacting with an older version of the data.
 
-In that output from `dat log`, look for the version of the first import. It's the very long string of letters and numbers that's preceded by `Version: `. (If you used a message, it will be the log entry with the message "Added cities dataset.") Run the below command, using that version number in place of `<version>`:
+In that output from `datbeta log`, look for the version of the first import. It's the very long string of letters and numbers that's preceded by `Version: `. (If you used a message, it will be the log entry with the message "Added cities dataset.") Run the below command, using that version number in place of `<version>`:
 
 ```
-dat checkout <version>
+datbeta checkout <version>
 ```
 
-If you run `dat status` and `dat export -d cities`, you should now see that the dat repository is at the same version it was when you first imported the cities dataset—Paris is missing.
+If you run `datbeta status` and `datbeta export -d cities`, you should now see that the datbeta repository is at the same version it was when you first imported the cities dataset—Paris is missing.
 
 Go back to the latest version of your repository with:
 
 ```
-dat checkout latest
+datbeta checkout latest
 ```
 
 And see what datasets currently exist with:
 
 ```
-dat datasets
+datbeta datasets
 ```
 
 ## Forks, branches, conflicts?
