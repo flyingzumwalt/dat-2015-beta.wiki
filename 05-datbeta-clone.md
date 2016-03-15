@@ -44,3 +44,5 @@ datbeta clone http://MY-SERVER-ADDRESS eukaryota
 You can pass an additional argument, in this case `eukaryota`, to clone the data into a custom folder name. Otherwise, it will use your server address as the folder name.
 
 If you `cd` into your new dat folder `eukaryota`, you should be able to do `datbeta status` to print out a summary of the data repository.
+
+**Next Step**: [[Package Config | 06 package config]]  
