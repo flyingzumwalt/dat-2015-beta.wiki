@@ -45,4 +45,4 @@ You can pass an additional argument, in this case `eukaryota`, to clone the data
 
 If you `cd` into your new dat folder `eukaryota`, you should be able to do `datbeta status` to print out a summary of the data repository.
 
-**Next Step**: [[Package Config | 06 package config]]  
+**Next Step**: [[Configuration | 06 package config]]  
