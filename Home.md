@@ -2,7 +2,8 @@ These are the steps from the original dat beta tutorial.
 
 _To run the steps, first [[install the 2015 dat beta | 00 Install datbeta]]_
 
-1. [[Install the 2015 dat beta | 00 Install datbeta]]
+Step 0: [[Install the 2015 dat beta | 00 Install datbeta]]
+
 1. [[init the repository | 01 init]]  
 1. [[Tabular Datasets | 02 tabular datasets]]  
 1. [[Collaboration | 03 collaboration]]  
