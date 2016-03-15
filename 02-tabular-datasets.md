@@ -101,7 +101,7 @@ We imported the same data into our dat again, and because our data lacks a **uni
 
 ## Importing JSON with keys
 
-Let's wipe the slate and start over again. Run `dat destroy` to get rid of the data we imported above, and then run `datbeta init` to initialize a fresh dat store, again accepting the defaults for the three prompts.
+Let's wipe the slate and start over again. Run `datbeta destroy` to get rid of the data we imported above, and then run `datbeta init` to initialize a fresh dat store, again accepting the defaults for the three prompts.
 
 Now import the data again, but this time let's specify that the `name` field should be used as the key (we know this isn't probably a unique key, but let's entertain it for now).
 
